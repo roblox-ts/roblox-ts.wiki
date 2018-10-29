@@ -1,1 +1,7 @@
 Welcome to the roblox-ts wiki!
+
+roblox-ts aims to have feature parity with [TypeScript](http://www.typescriptlang.org/) where possible. However, a few features are not supported due to constraints when compiling to Lua.
+
+This wiki contains a list of articles specific to roblox-ts usage.
+
+If you're looking for more general TypeScript information, please refer to the [TypeScript Handbook](https://www.typescriptlang.org/docs/handbook/basic-types.html).
