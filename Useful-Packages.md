@@ -1,0 +1,31 @@
+Here's a list of useful npm packages that are compatible with **roblox-ts**.
+
+## [rbx-services](https://github.com/roblox-ts/rbx-services)
+Exports most commonly used Roblox services. This makes them really easy to use.
+```TS
+import { Players } from "rbx-services";
+
+Players.PlayerAdded.Connect(player => print("Player was added!", player.Name));
+```
+
+## [rbx-event](https://github.com/roblox-ts/rbx-event)
+A type safe implementation of BindableEvents written in TypeScript
+
+```TS
+import { Event } from "rbx-event";
+
+const e = new Event<[number, string]>();
+e.connect((a, b) => print(a, b));
+let n = 0;
+while (true) {
+    wait(1);
+    e.fire(++n, "test");
+}
+```
+
+## [rbx-inspect](https://github.com/osyrisrblx/rbx-inspect)
+A copy of [kikito's inspect.lua library](https://github.com/kikito/inspect.lua) coupled with type definitions.
+```TS
+import inspect = require("rbx-inspect");
+
+print(inspect([1, 2, 3]));```
