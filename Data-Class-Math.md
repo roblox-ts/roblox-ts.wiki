@@ -21,7 +21,7 @@ the following will compile into:
 ```Lua
 local v0 = Vector3.new(1, 2);
 local v1 = Vector3.new(3, 4);
-local v3 = (v0 + v1);
+local v2 = (v0 + v1);
 ```
 
 The macro calls are properly typed so that TypeScript understands statically what each call returns.
@@ -35,12 +35,12 @@ Additionally, you can chain these calls together and additional parentheses will
 ```TS
 let x = v0
     .add(v1)
-    .add(v2)
-    .add(v3)
-    .add(v4);
+    .mul(v2)
+    .div(v3)
+    .sub(v4);
 ```
 
 which compiles into
 ```Lua
-local x = ((((v0 + v1) + v2) + v3) + v4);
+local x = ((((v0 + v1) * v2) / v3) - v4);
 ```
