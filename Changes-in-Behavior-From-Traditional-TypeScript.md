@@ -7,3 +7,5 @@ In general, these changes are made to remove bad behavior that TypeScript inheri
 In general, conditionals in **roblox-ts** evaluate as you'd expect them to in Lua.
 
 This means that `0`, `NaN`, and empty strings (`""`) are now truthy.
+
+The only falsy values in **roblox-ts** are `false` and `undefined`.
