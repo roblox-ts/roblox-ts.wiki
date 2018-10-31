@@ -1,4 +1,5 @@
-This page serves as a list of _intentional_ changes in behavior from traditional TypeScript functionality.
+This page serves as a list of _intentional_ changes in behavior from traditional TypeScript functionality.\
+In general, these changes are made to remove bad behavior that TypeScript inherits from JavaScript.
 
 ***
 
