@@ -8,4 +8,4 @@ In general, conditionals in **roblox-ts** evaluate as you'd expect them to in Lu
 
 This means that `0`, `NaN`, and empty strings (`""`) are now truthy.
 
-The only falsy values in **roblox-ts** are `false` and `undefined`.
+The only falsy values are `false` and `undefined`.
