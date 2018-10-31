@@ -13,7 +13,5 @@ The only falsy values are `false` and `undefined`.
 ***
 
 ### Removed Features
-Some features have been removed from TypeScript.
-- binary operators
-- `null`
-- loop labels
+Some features from traditional TypeScript have been removed intentionally or not yet supported.\
+[You can find a list of them here.](https://github.com/roblox-ts/roblox-ts/wiki/Unsupported-Features)
