@@ -5,3 +5,5 @@ This page will keep track of TypeScript features that are unsupported within rob
 - loop labels (used by `continue` and `break`)
 - spread operator in object literals
 - class or function prototypes
+- try/catch
+- non-string throws
