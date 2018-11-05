@@ -10,7 +10,7 @@ Creating your own package is easy.
 
 1. Give your package a name.\
 **roblox-ts package names should _always_ begin with the prefix `rbx-`.**\
-For example, `rbx-my-awesome-package`.\
+For example, `rbx-my-awesome-package`.
 
 2. Create an empty project directory for your package.
 
