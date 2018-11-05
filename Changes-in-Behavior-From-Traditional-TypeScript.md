@@ -10,6 +10,10 @@ This means that `0`, `NaN`, and empty strings (`""`) are now truthy.
 
 The only falsy values are `false` and `undefined`.
 
+### Map and Set Values Are Not Ordered by Insertion
+In TypeScript and JavaScript, `Map` and `Set` object values are kept in order by time of insertion when accessed. However, in roblox-ts, this is not the case for performance reasons, as [Maps are the only way we can represent all of the features of Lua tables](https://github.com/roblox-ts/roblox-ts/wiki/Known-Workflow-Issues#objects-may-only-have-string-keys).
+
+
 ***
 
 ### Removed Features
