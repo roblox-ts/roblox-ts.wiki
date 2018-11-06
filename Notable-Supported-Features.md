@@ -7,4 +7,5 @@ Here are some of the more notable and useful features of roblox-ts that are supp
 - Array methods (.map, .filter, etc.)
 - Object.assign, Object.entries, Object.keys, Object.values
 - String methods
+- Rest/spread syntax in objects and arrays
 - All functions are called with a `.` as there is no `:` method syntax in TypeScript. Emitted Lua will call functions with `:` or `.` depending on its type definition (as members of objects, arrow functions are called with `.`, normal functions with `:`).
