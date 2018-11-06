@@ -13,4 +13,4 @@ const playerMap = new Map<Player, number>
 playerMap.set(somePlayer, 5)
 ```
 
-[`Set`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set)) is another useful data type that holds a set of unique values. It is akin to an array, but uniqueness is enforced.
+[`Set`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set) is another useful data type that holds a set of unique values. It is akin to an array, but uniqueness is enforced.
