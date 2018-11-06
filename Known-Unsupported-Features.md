@@ -7,7 +7,6 @@ Some of these are intended removals, others may be added in the future!
 - `null` (use `undefined` instead!)
 - binary operators (`&`, `|`, `^`, `~`, `<<`, `>>`, `>>>`)
 - loop labels (used by `continue` and `break`)
-- spread operator in object literals
 - class or function prototypes
 - try/catch
 - non-string throws
