@@ -11,3 +11,4 @@ Some of these are intended removals, others may be added in the future!
 - class or function prototypes
 - try/catch
 - non-string throws
+- class expressions
