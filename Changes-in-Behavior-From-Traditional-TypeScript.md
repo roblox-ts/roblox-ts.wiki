@@ -18,4 +18,4 @@ In TypeScript and JavaScript, `Map` and `Set` object values are kept in order by
 
 ### Removed Features
 Some features from traditional TypeScript have been removed intentionally or not yet supported.\
-[You can find a list of them here.](https://github.com/roblox-ts/roblox-ts/wiki/Unsupported-Features)
+[You can find a list of them here.](https://github.com/roblox-ts/roblox-ts/wiki/Known-Unsupported-Features)
