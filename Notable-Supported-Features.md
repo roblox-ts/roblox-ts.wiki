@@ -1,0 +1,10 @@
+Here are some of the more notable and useful features of roblox-ts that are supported right now:
+
+- [Promises](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise) with `new Promise` (uses [roblox-lua-promise](https://github.com/lpghatguy/roblox-lua-promise) internally)
+- async/await with promises
+- [Map](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map) (Also WeakMap)
+- [Set](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set) (Also WeakSet)
+- Array methods (.map, .filter, etc.)
+- Object.assign, Object.entries, Object.keys, Object.values
+- String methods
+- All functions are called with a `.` as there is no `:` method syntax in TypeScript. Emitted Lua will call functions with `:` or `.` depending on its type definition (as members of objects, arrow functions are called with `.`, normal functions with `:`).
