@@ -22,8 +22,31 @@ while (true) {
 ```
 
 ## [rbx-inspect](https://github.com/osyrisrblx/rbx-inspect)
-A copy of [kikito's inspect.lua library](https://github.com/kikito/inspect.lua) coupled with type definitions.
+A copy of [kikito's inspect.lua library](https://github.com/kikito/inspect.lua) with type definitions.
 ```TS
 import inspect = require("rbx-inspect");
 print(inspect([1, 2, 3]));
+```
+
+## [rbx-datastore2](https://github.com/osyrisrblx/rbx-datastore2)
+A copy of [Kampfkarren's DataStore2 library](https://devforum.roblox.com/t/how-to-use-datastore2-data-store-caching-and-data-loss-prevention/136317) with type definitions.
+```TS
+import { ReplicatedStorage, Players } from "rbx-services";
+import DataStore2 = require("rbx-datastore2");
+
+Players.PlayerAdded.Connect(player => {
+    const coinsStore = DataStore2<number>("coins", player);
+
+    const cointAmountRemote = ReplicatedStorage.CoinAmount as RemoteEvent;
+    function callRemote(value: number) {
+        cointAmountRemote.FireClient(player, value);
+    }
+
+    // Fire a remote event to the player telling them how many coins they have.
+    // If this is their first time playing the game, they'll start out with 100.
+    callRemote(coinsStore.Get(100));
+
+    // Everytime the coin store updates, we'll send the RemoteEvent again.
+    coinsStore.OnUpdate(callRemote);
+});
 ```
