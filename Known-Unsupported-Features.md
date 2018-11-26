@@ -5,9 +5,7 @@ Any feature that is unsupported but not listed on this page is considered a bug!
 Some of these are intended removals, others may be added in the future!
 
 - `null` (use `undefined` instead!)
-- binary operators (`&`, `|`, `^`, `~`, `<<`, `>>`, `>>>`)
+- `~` and `>>>` bitwise operators
 - loop labels (used by `continue` and `break`)
 - class or function prototypes
-- try/catch
-- non-string throws
 - class expressions
