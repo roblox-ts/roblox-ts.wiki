@@ -33,7 +33,7 @@ Roact.mount(helloWorld, PlayerGui, "helloWorldGui");
 
 ## JSX TypeScript
 Using the JSX version of Roact requires that the file end with `.tsx` instead of `.ts`.
-```
+```jsx
 import * as Roact from "rbx-roact";
 const Players = game.GetService("Players");
 const LocalPlayer = Players.LocalPlayer!;
@@ -50,7 +50,7 @@ Roact.mount(helloWorld, PlayerGui, "helloWorldGui");
 Creating a component in `roblox-ts` for Roact is like creating another class in `roblox-ts`. The difference is, you inherit `Roact.Component` instead.
 
 ## Vanilla TypeScript
-```
+```jsx
 import * as Roact from "rbx-roact";
 const Players = game.GetService("Players");
 const LocalPlayer = Players.LocalPlayer!;
@@ -75,7 +75,7 @@ Roact.mount(Roact.createElement(HelloWorld, {name: "Roact"}), PlayerGui, "helloW
 ```
 
 ## JSX TypeScript
-```
+```jsx
 import * as Roact from "rbx-roact";
 const Players = game.GetService("Players");
 const LocalPlayer = Players.LocalPlayer!;
@@ -100,7 +100,7 @@ Roact.mount(<HelloWorld name="React"/>, PlayerGui, "helloWorldGui");
 # State handling
 Everything in https://roblox.github.io/roact/guide/state-and-lifecycle/ can be applied to our roact class as well.
 
-```
+```jsx
 // ... import, PlayerGui, etc.
 
 interface ClockState { 
