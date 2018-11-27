@@ -61,7 +61,7 @@ interface HelloWorldProps {
 	name: string;
 }
 class HelloWorld extends Roact.Component<HelloWorldState, HelloWorldProps> {
-	public render(): Roact.Element {
+	render(): Roact.Element {
 		return Roact.createElement("ScreenGui", {}, {
 			HelloWorld: Roact.createElement("TextLabel", {
 				Size: new UDim2(0, 400, 0, 300),
@@ -86,7 +86,7 @@ interface HelloWorldProps {
 	name: string;
 }
 class HelloWorld extends Roact.Component<HelloWorldState, HelloWorldProps> {
-	public render(): Roact.Element {
+	render(): Roact.Element {
 		return <screengui>
 			<textlabel Key="HelloWorld" Size={new UDim2(0, 400, 0, 300)} Text={`Hello, ${this.props.name}!`}/>
 		</screengui>;
@@ -121,7 +121,7 @@ class Clock extends Roact.Component<ClockState, ClockProps> {
 		}
 	}
 
-	public render(): Roact.Element {
+	render(): Roact.Element {
 		const {currentTime} = this.state;
 // JSX --------------
 		return <screengui>
@@ -139,7 +139,7 @@ class Clock extends Roact.Component<ClockState, ClockProps> {
 // ------------------
 	}
 
-	public didMount() {
+	didMount() {
 		this.running = true;
 
 		spawn(() => {
@@ -152,7 +152,7 @@ class Clock extends Roact.Component<ClockState, ClockProps> {
 		});
 	}
 
-	public willUnmount() {
+	willUnmount() {
 		this.running = false;
 	}
 }
