@@ -22,8 +22,15 @@ For an example of how a TypeScript-based package might look, check out [rbx-serv
 
 1. Create a `src` folder and copy the `tsconfig.json` from the roblox-ts README.
 
-2. Inside of your `tsconfig.json` file, you should add the following under "compilerOptions":\
-`"declaration": true,`
+2. Inside of your `tsconfig.json` file, you should:
+    - Add the following under "compilerOptions": 
+    `"declaration": true,`
+    - And the following in the root of your tsconfig.json:
+      ```json
+      "include": [
+		"./src/**/*"
+      ]
+      ```
 
 3. Create your .ts files within your `src` folder.
 
