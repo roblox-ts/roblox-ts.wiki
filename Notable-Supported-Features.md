@@ -9,7 +9,7 @@ Here are some of the more notable and useful features of roblox-ts that are supp
 - Object.assign, Object.entries, Object.keys, Object.values
 - String methods
 - Rest/spread syntax in objects and arrays
-- Try/catch and non-string throws
+- Try/catch and object throws
 - Bitwise operations (except `~` and `>>>`)
 - TSX for Roact with the [rbx-roact](https://github.com/roblox-ts/rbx-roact) package
 - Files named `index.ts` will be transpiled as `init.lua` in order to align with conventional [syncing plugin details](https://lpghatguy.github.io/rojo/sync-details/), allowing you to have scripts inside of other scripts in the game tree.
